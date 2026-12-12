@@ -1,8 +1,8 @@
-# PoE2 Auto Farm Bot
+# Path of Exile 2 Auto Farm Bot
 
 Download: soon
 
-Full auto farm bot for PoE2: route, skill rotation, potion upkeep and loot.
+Full auto farm bot for Path of Exile 2: route, skill rotation, potion upkeep and loot.
 
 ## Modules
 
